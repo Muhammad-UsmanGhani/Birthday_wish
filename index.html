@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shehad Birthday</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="pageLoader">
+        <div class="loaderHeart"></div>
+        <div class="loaderText">Loading your surprise Jaan<span class="dots"><span>.</span><span>.</span><span>.</span></span></div>
+    </div>
+
+    <div id="wrapper">
+        <div class="flag__birthday">
+            <img src="./images/1.png" alt="" width="350" class="flag__left">
+            <img src="./images/1.png" alt="" width="350" class="flag__right">
+        </div>
+        <div class="content">
+            <div class="left">
+                <div class="title">
+                    <h1 class="happy">
+                        <span style="--t: 4s;">H</span>
+                        <span style="--t: 4.2s;">a</span>
+                        <span style="--t: 4.4s;">p</span>
+                        <span style="--t: 4.6s;">p</span>
+                        <span style="--t: 4.8s;">y</span>
+                    </h1>
+                    <h1 class="birthday">
+                        <span style="--t: 5s;">B</span>
+                        <span style="--t: 5.2s;">i</span>
+                        <span style="--t: 5.4s;">r</span>
+                        <span style="--t: 5.6s;">t</span>
+                        <span style="--t: 5.8s;">h</span>
+                        <span style="--t: 6s;">d</span>
+                        <span style="--t: 6.2s;">a</span>
+                        <span style="--t: 6.4s;">y</span>
+                    </h1>
+                    <div class="hat">
+                        <img src="./images/hat.png" alt="" width="130">
+                    </div>
+                </div>
+                <div class="date__of__birth">
+                    <span></span>
+                </div>
+                <div class="btn">
+                    <button id="btn__letter">
+                        <div class="mail">
+                            Click Here Jana
+                            <i class="fa-regular fa-envelope"></i>
+                        </div>
+                    </button>
+
+                </div>
+            </div>
+            <div class="right">
+                <div class="box__account">
+                    <div class="image">
+                        <img src="./images/unnamed.png" alt="">
+                    </div>
+                    <div class="name">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>Meri Jaan <h1>&#x1FAE0;</h1></span>
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="balloon_one">
+                        <img width="100px" src="./images/balloon1.png" alt="">
+                    </div>
+                    <div class="balloon_two">
+                        <img width="100px" src="./images/balloon2.png" alt="">
+                    </div>
+                </div>
+                <div class="cricle">
+                    <div class="text__cricle">
+                        <span style="--i: 1;">h</span>
+                        <span style="--i: 2;">a</span>
+                        <span style="--i: 3;">p</span>
+                        <span style="--i: 4;">p</span>
+                        <span style="--i: 5;">y</span>
+                        <span style="--i: 6;">-</span>
+                        <span style="--i: 7;">b</span>
+                        <span style="--i: 8;">i</span>
+                        <span style="--i: 9;">r</span>
+                        <span style="--i: 10;">t</span>
+                        <span style="--i: 11;">h</span>
+                        <span style="--i: 12;">d</span>
+                        <span style="--i: 13;">a</span>
+                        <span style="--i: 14;">y</span>
+                        <span style="--i: 15;">-</span>
+                    </div>
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+            </div>
+        </div>
+        <div class="decorate_star star1" style="--t: 15s;"></div>
+        <div class="decorate_star star2" style="--t: 15.2s;"></div>
+        <div class="decorate_star star3" style="--t: 15.4s;"></div>
+        <div class="decorate_star star4" style="--t: 15.6s;"></div>
+        <div class="decorate_star star5" style="--t: 15.8s;"></div>
+        <div class="decorate_flower--one" style="--t: 15s;">
+            <img width="20" src="./images/decorate_flower.png" alt="">
+        </div>
+        <div class="decorate_flower--two" style="--t: 15.3s;">
+            <img width="20" src="./images/decorate_flower.png" alt="">
+        </div>
+        <div class="decorate_flower--three" style="--t: 15.6s;">
+            <img width="20" src="./images/decorate_flower.png" alt="">
+        </div>
+        <div class="decorate_bottom">
+            <img src="./images/decorate.png" alt="" width="100">
+        </div>
+        <div class="smiley__icon">
+            <img src="./images/smiley_icon.png" alt="" width="100">
+        </div>
+
+
+        <div class="cakeScene" id="cakeScene">
+            <audio id="birthdayAudio" src="images/Birthday Instrument.mp3" preload="auto"></audio>
+            <div class="cakeSceneInner">
+                <svg class="curvedBanner" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg">
+                    <path id="bannerArc" d="M 15 90 Q 150 -25 285 90" fill="transparent"></path>
+                    <text width="300">
+                        <textPath href="#bannerArc" xlink:href="#bannerArc" startOffset="50%" text-anchor="middle" class="bannerText">Happy Birthday Jana</textPath>
+                    </text>
+                </svg>
+                <div class="cakeWrap" id="cakeWrap">
+                <svg class="knife" id="knifeSvg" viewBox="0 0 40 150" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="14" y="55" width="12" height="85" rx="5" fill="#c9922f"></rect>
+                    <rect x="14" y="55" width="12" height="10" fill="#8a611c"></rect>
+                    <path d="M8 0 L32 0 L26 60 L14 60 Z" fill="#eef0f2" stroke="#b9bec4" stroke-width="1.5"></path>
+                </svg>
+
+                <div class="cakeHalf left" id="cakeLeft">
+                    <div class="cakeArt">
+                        <svg viewBox="0 0 220 170" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="110" cy="158" rx="95" ry="8" fill="#ffffff" opacity="0.85"></ellipse>
+                            <rect x="15" y="95" width="190" height="55" rx="14" fill="#FF7882"></rect>
+                            <rect x="15" y="95" width="190" height="16" rx="8" fill="#ffffff"></rect>
+                            <rect x="50" y="55" width="120" height="45" rx="14" fill="#ffece6"></rect>
+                            <rect x="50" y="55" width="120" height="14" rx="7" fill="#ffffff"></rect>
+                            <circle cx="65" cy="54" r="8" fill="#ffffff"></circle>
+                            <circle cx="90" cy="53" r="8" fill="#ffffff"></circle>
+                            <circle cx="130" cy="53" r="8" fill="#ffffff"></circle>
+                            <circle cx="155" cy="54" r="8" fill="#ffffff"></circle>
+                            <rect x="104" y="25" width="12" height="35" rx="3" fill="#FFD166"></rect>
+                            <rect x="104" y="25" width="12" height="8" fill="#FF7882"></rect>
+                            <path d="M110 6 C114 12 116 16 110 22 C104 16 106 12 110 6 Z" fill="#FFA23A">
+                                <animate attributeName="d" dur="0.6s" repeatCount="indefinite"
+                                    values="M110 6 C114 12 116 16 110 22 C104 16 106 12 110 6 Z;
+                                             M110 4 C115 11 117 17 110 23 C103 17 105 11 110 4 Z;
+                                             M110 6 C114 12 116 16 110 22 C104 16 106 12 110 6 Z" />
+                            </path>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="cakeHalf right" id="cakeRight">
+                    <div class="cakeArt">
+                        <svg viewBox="0 0 220 170" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="110" cy="158" rx="95" ry="8" fill="#ffffff" opacity="0.85"></ellipse>
+                            <rect x="15" y="95" width="190" height="55" rx="14" fill="#FF7882"></rect>
+                            <rect x="15" y="95" width="190" height="16" rx="8" fill="#ffffff"></rect>
+                            <rect x="50" y="55" width="120" height="45" rx="14" fill="#ffece6"></rect>
+                            <rect x="50" y="55" width="120" height="14" rx="7" fill="#ffffff"></rect>
+                            <circle cx="65" cy="54" r="8" fill="#ffffff"></circle>
+                            <circle cx="90" cy="53" r="8" fill="#ffffff"></circle>
+                            <circle cx="130" cy="53" r="8" fill="#ffffff"></circle>
+                            <circle cx="155" cy="54" r="8" fill="#ffffff"></circle>
+                            <rect x="104" y="25" width="12" height="35" rx="3" fill="#FFD166"></rect>
+                            <rect x="104" y="25" width="12" height="8" fill="#FF7882"></rect>
+                            <path d="M110 6 C114 12 116 16 110 22 C104 16 106 12 110 6 Z" fill="#FFA23A">
+                                <animate attributeName="d" dur="0.6s" repeatCount="indefinite"
+                                    values="M110 6 C114 12 116 16 110 22 C104 16 106 12 110 6 Z;
+                                             M110 4 C115 11 117 17 110 23 C103 17 105 11 110 4 Z;
+                                             M110 6 C114 12 116 16 110 22 C104 16 106 12 110 6 Z" />
+                            </path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <div class="boxMail">
+            <i class="fa-solid fa-xmark"></i>
+            <div class="boxMail-container">
+                <div class="card1">
+                    <div class="userImg">
+                        <img src="images/unnamed.png" alt="">
+                    </div>
+                    <h4 class="username">Aapke Liye: Meri Jaan 💖<span class="underline"></span></h4>
+
+                    <h1>سالگرہ مبارک<br> جاناں</h1>
+                    <div class="imageCute">
+                        <img src="cute1.png" alt="">
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="card2-content">
+                        <h2 id="letterText"></h2>
+
+                        <div class="imageCute2">
+                            <img src="cute2.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script>
+    // ---- Birthday heart loader: hides once the page is fully loaded ----
+    window.addEventListener('load', function () {
+        setTimeout(function () {
+            let loader = document.getElementById('pageLoader');
+            loader.classList.add('hide');
+            setTimeout(function () {
+                loader.remove();
+            }, 700);
+        }, 500); // keeps loader visible at least half a second so it doesn't just flash
+    });
+    
+    let datetxt = "17 August ";
+    let datatxtletter = "My love. You are a very special girl. I always silently thank you for coming into my life. Today, I wish you all the best, lots of health, and lots of joy. I always hope we will celebrate many more birthdays like this together. Happy birthday to you.💕";
+    let titleLetter = "To you";
+    let charArrDate = datetxt.split('');
+    let charArrDateLetter = datatxtletter.split('');
+    let charArrTitle = titleLetter.split('');
+    let currentIndex = 0;
+    let currentIndexLetter = 0;
+    let currentIndexTitle = 0;
+    let date__of__birth = document.querySelector(".date__of__birth span");
+    let text__letter = document.querySelector(".text__letter p");
+    setTimeout(function () {
+        timeDatetxt = setInterval(function () {
+            if (currentIndex < charArrDate.length) {
+                date__of__birth.textContent += charArrDate[currentIndex];
+                currentIndex++;
+            }
+            else {
+                let i = document.createElement("i");
+                i.className = "fa-solid fa-star"
+                document.querySelector(".date__of__birth").prepend(i)
+                document.querySelector(".date__of__birth").appendChild(i.cloneNode(true))
+                clearInterval(timeDatetxt)
+            }
+        }, 100)
+    }, 12000)
+
+    // Full birthday message that gets typed out automatically once the letter opens
+    let letterMessage = `میری جان کو سالگرہ بہت بہت مبارک ہو! 🎉🫠
+
+آج کا دن میرے لیے بھی اتنا ہی خاص ہے، جتنی آپ خاص ہیں میری جان۔ 🥹💖
+
+میں بس اتنا کہنا چاہتا ہوں کہ آپ میری زندگی کا سب سے خوبصورت حصہ ہیں۔ 🌹✨ آپ کے ساتھ باتیں کرنا، ہنسنا، اور ہر چھوٹی چھوٹی، بےتکی سی باتیں شیئر کرنا مجھے بےحد پسند ہے۔ 🥰💬
+
+آپ صرف میری پسند نہیں، بلکہ میری محبت ہیں۔ ❤️🫶 آپ کے ساتھ گزارا ہوا ہر لمحہ میری زندگی کی سب سے قیمتی یاد ہے۔ 🌸💞
+
+اللہ تعالیٰ آپ کو ہمیشہ خوش رکھے، سلامت رکھے، آپ کی ہر دعا قبول فرمائے، اور آپ کی زندگی کو ہمیشہ خوشیوں، کامیابیوں اور مسکراہٹوں سے بھر دے۔ آمین۔ 🤲🌷
+
+ایک بار پھر میری جان کو دل کی گہرائیوں سے سالگرہ بہت بہت مبارک ہو۔ 🎂🎈😘`;
+
+    let letterEl = document.getElementById('letterText');
+    let letterIndex = 0;
+    let letterInterval = null;
+    let openTimer = null;
+    let typeStartTimer = null;
+
+    function typeLetter() {
+        clearInterval(letterInterval);
+        letterInterval = setInterval(function () {
+            if (letterIndex < letterMessage.length) {
+                letterEl.textContent += letterMessage[letterIndex];
+                letterIndex++;
+            } else {
+                clearInterval(letterInterval);
+            }
+        }, 45); // slower, readable typing speed
+    }
+
+    function resetLetter() {
+        clearTimeout(openTimer);
+        clearTimeout(typeStartTimer);
+        clearInterval(letterInterval);
+        letterIndex = 0;
+        letterEl.textContent = "";
+        document.querySelector('.boxMail-container').classList.remove('opened');
+    }
+
+    let mailBox = document.querySelector('.mail')
+    let boxmail = document.querySelector('.boxMail')
+    var close = document.querySelector('.fa-xmark')
+
+    // ----- Book opening (unchanged behaviour, now wrapped in a function) -----
+    function openBook() {
+        mailBox.classList.toggle('active')
+        boxmail.classList.add('active')
+
+        openTimer = setTimeout(function () {
+            document.querySelector('.boxMail-container').classList.add('opened');
+        }, 400);
+
+        typeStartTimer = setTimeout(function () {
+            typeLetter();
+        }, 3500);
+    }
+
+    // ----- Cake cutting intro (plays once, then opens the book) -----
+    let cakeScene = document.getElementById('cakeScene');
+    let cakeWrap = document.getElementById('cakeWrap');
+    let cakeLeft = document.getElementById('cakeLeft');
+    let cakeRight = document.getElementById('cakeRight');
+    let knifeSvg = document.getElementById('knifeSvg');
+    let birthdayAudio = document.getElementById('birthdayAudio');
+
+    function playCakeIntro(callback) {
+        cakeScene.classList.add('show');
+
+        requestAnimationFrame(function () {
+            cakeWrap.classList.add('grow'); // cake grows small -> big
+        });
+
+        try {
+            birthdayAudio.currentTime = 0;
+            birthdayAudio.play();
+        } catch (e) { }
+
+        setTimeout(function () {
+            knifeSvg.classList.add('cut'); // knife comes down and cuts
+        }, 1400);
+
+        setTimeout(function () {
+            cakeLeft.classList.add('split'); // cake splits into 2 pieces
+            cakeRight.classList.add('split');
+        }, 2300);
+
+        setTimeout(function () {
+            cakeScene.classList.add('fadeOut'); // whole scene fades/disappears
+            // audio keeps playing, it will only stop when the book/letter is closed
+        }, 3300);
+
+        setTimeout(function () {
+            cakeScene.classList.remove('show', 'fadeOut');
+            cakeWrap.classList.remove('grow');
+            knifeSvg.classList.remove('cut');
+            cakeLeft.classList.remove('split');
+            cakeRight.classList.remove('split');
+            callback(); // now open the book, exactly as before
+        }, 3950);
+    }
+
+    mailBox.onclick = function () {
+        if (boxmail.classList.contains('active')) return; // already open, don't replay
+        playCakeIntro(openBook);
+    }
+
+    close.addEventListener('click', function () {
+        boxmail.classList.remove('active')
+        mailBox.classList.remove('active')
+        resetLetter();
+        try {
+            birthdayAudio.pause();
+            birthdayAudio.currentTime = 0;
+        } catch (e) { }
+    })
+</script>
+
+</html>
